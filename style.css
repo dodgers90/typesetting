@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Open+Sans:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  min-width: 1000px;
+  max-width: 1400px;
+}
+
+/* Layout */
+
+section {
+  float: left;
+  width: 50%;
+}
+
+aside {
+  float: left;
+  width: 30%;
+}
+
+nav {
+  float: left;
+  width: 20%;
+}
+
+footer {
+  clear: both;
+}
+
+header, section, aside, nav, footer {
+  padding: 20px;
+}
+
+/* header and footer */
+
+header, footer {
+  border-top: 5px solid #a66;
+  border-bottom: 5px solid #a66;
+}
+
+/* WRITE YOUR styling/typesetting CSS code BELOW HERE */
+
+/* Font & text styling */
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Tinos', serif;
+  line-height: 1.4;
+  letter-spacing: 0.01rem;
+  word-spacing: 0.02rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+  letter-spacing: 0.02rem;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+section h2 + p {
+  text-indent: 1.25rem;
+}
+
+/* Links */
+a {
+  color: #a66;
+  text-decoration: underline;
+  outline: none;
+}
+
+a:visited {
+  color: #844;
+}
+
+a:hover,
+a:focus {
+  color: #c77;
+  text-decoration: none;
+}
+
+a:active {
+  color: #a66;
+  font-weight: bold;
+}
+
+a[href^="http"]::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-left: 0.2rem;
+  vertical-align: middle;
+  background: url("external-link-52.png") no-repeat center;
+  background-size: contain;
+}
+
+/* Lists */
+ul, ol {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 2.5rem;
+}
+
+li {
+  line-height: 1.4;
+}
+
+ul {
+  list-style-type: square;
+}
+
+/* Navigation menu */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 1rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.4rem;
+  text-decoration: none;
+  color: #000;
+  background-color: #f8f8f8;
+  border: 1px solid #ccc;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #eee;
+}
