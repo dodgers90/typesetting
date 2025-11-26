@@ -1,5 +1,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Open+Sans:wght@400;700&display=swap');
 
+/* ===== Student Additions (TOP SUMMARY COPY for Instructor) ===== */
+
+
+/* Summary of student additions (non-functional dupllicate) */
+html {
+  font-size: 12px;
+}
+
+body {
+  font-family: 'Tinos', serif;
+  line-height: 1.4;
+  letter-spacing: 0.01rem;
+  word-spacing: 0.02rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+  letter-spacing: 0.02rem;
+}
+/* ===== End Student Additions (TOP SUMMARY COPY) ===== */
+
 * {
   box-sizing: border-box;
 }
@@ -44,9 +65,11 @@ header, footer {
 
 /* WRITE YOUR styling/typesetting CSS code BELOW HERE */
 
-/* Font & text styling */
+/* ===== Student Additions (FULL VERSION — BOTTOM) ===== */
+
+/* Fonts & text styling */
 html {
-  font-size: 10px;
+  font-size: 12px; /* updated based on feedback */
 }
 
 body {
@@ -122,7 +145,7 @@ ul {
   list-style-type: square;
 }
 
-/* Navigation menu */
+/* Navigation */
 nav ul {
   list-style: none;
   margin: 0;
@@ -146,3 +169,5 @@ nav a:hover,
 nav a:focus {
   background-color: #eee;
 }
+
+/* ===== End Student Additions (FULL VERSION — BOTTOM) ===== */
